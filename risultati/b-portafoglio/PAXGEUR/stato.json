@@ -5,8 +5,20 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 95.48538847380472,
-  "posizione": null,
+  "capitale": 0,
+  "posizione": {
+    "mercato": "PAXGEUR",
+    "prezzoIngresso": 3371.214765,
+    "prezzoMercatoIngresso": 3369.53,
+    "quantita": 0.02829543803191352,
+    "controvaloreIngresso": 95.3899984753294,
+    "commissioneIngresso": 0.0953899984753294,
+    "momentoIngresso": 1796000400,
+    "candelaIngresso": 1795996800,
+    "motivoIngresso": "quinto più alto",
+    "condizioniIngresso": null,
+    "segnaleId": "PAXGEUR-370"
+  },
   "operazioni": [
     {
       "numero": 1,
@@ -59,6 +71,13 @@
       "portafoglio": 95.48538847380472,
       "mercato": 92.77138610715555,
       "prezzo": 3252.92
+    },
+    {
+      "momento": 1795996800,
+      "candela": 1795910400,
+      "portafoglio": 95.23254101210973,
+      "mercato": 95.98638012971364,
+      "prezzo": 3365.65
     }
   ],
   "benchmark": {
@@ -77,9 +96,10 @@
     "K0": 365,
     "eseguite": [
       367,
-      368
+      368,
+      370
     ],
-    "ultimaK": 368,
+    "ultimaK": 369,
     "inSospeso": null,
     "lacune": []
   }

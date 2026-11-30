@@ -5,8 +5,20 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 100,
-  "posizione": null,
+  "capitale": 0,
+  "posizione": {
+    "mercato": "LTCEUR",
+    "prezzoIngresso": 39.969975,
+    "prezzoMercatoIngresso": 39.95,
+    "quantita": 2.4993785935592885,
+    "controvaloreIngresso": 99.90009990009992,
+    "commissioneIngresso": 0.09990009990009992,
+    "momentoIngresso": 1796000400,
+    "candelaIngresso": 1795996800,
+    "motivoIngresso": "quinto più alto",
+    "condizioniIngresso": null,
+    "segnaleId": "LTCEUR-688"
+  },
   "operazioni": [],
   "istantanee": [
     {
@@ -36,6 +48,13 @@
       "portafoglio": 100,
       "mercato": 73.58308827417302,
       "prezzo": 36.6
+    },
+    {
+      "momento": 1795996800,
+      "candela": 1795910400,
+      "portafoglio": 99.7252058830156,
+      "mercato": 80.217629020205,
+      "prezzo": 39.9
     }
   ],
   "benchmark": {
@@ -52,8 +71,10 @@
   "prova": {
     "impronta": "b77d6170b06a",
     "K0": 683,
-    "eseguite": [],
-    "ultimaK": 686,
+    "eseguite": [
+      688
+    ],
+    "ultimaK": 687,
     "inSospeso": null,
     "lacune": []
   }
