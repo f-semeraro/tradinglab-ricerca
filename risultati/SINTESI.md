@@ -1,11 +1,11 @@
 # Sintesi del laboratorio
 
 Ogni riga è un portafoglio di carta indipendente, partito con 100,00 €. Il confronto è con il «comprato e basta» sulla stessa coppia, dallo stesso punto di partenza.
-Ultima candela elaborata: quella che apre alle 04 dic 2026, 23:00 (ora di Europe/Rome).
+Ultima candela elaborata: quella che apre alle 05 dic 2026, 07:00 (ora di Europe/Rome).
 
 | strategia | coppia | candele | capitale | vs comprato e basta | operazioni chiuse | drawdown massimo | posizione aperta |
 |---|---|---|---:|---:|---:|---:|---|
-| rsi-base | SOLEUR | 60 min | 100,00 € (0,00%) | 43,18 punti | 0 | 0,00% | no |
+| rsi-base | SOLEUR | 60 min | 100,00 € (0,00%) | 42,56 punti | 0 | 0,00% | no |
 
 ## Strategie settimanali (prova in avanti)
 
@@ -29,9 +29,9 @@ liu-b, detzel-140 e questo portafoglio seguono tutti la stessa tendenza: i loro 
 
 | strategia | monete | giorni trascorsi | operazioni chiuse | rendimento contro buy and hold | drawdown massimo | verdetto | campione |
 |---|---:|---:|---:|---|---|---|---|
-| b-giornaliera | 20 | 32 | 2 | -0,03% contro -24,04% (24,01 punti) | -1,03% (buy and hold -25,68%) | in attesa del verdetto di liu-b | prova in avanti: tendenza, non indipendente da liu-b |
+| b-giornaliera | 20 | 33 | 2 | -1,65% contro -33,79% (32,14 punti) | -1,65% (buy and hold -34,29%) | in attesa del verdetto di liu-b | prova in avanti: tendenza, non indipendente da liu-b |
 
-Informativo: rendimento annuo -0,34%, rendimento annuo diviso drawdown -0,33, operazioni all'anno 1,1 per moneta. liu-b sulle stesse monete: rendimento -0,25%, drawdown -0,25%.
+Informativo: rendimento annuo -16,86%, rendimento annuo diviso drawdown -10,19, operazioni all'anno 1,1 per moneta. liu-b sulle stesse monete: rendimento -0,25%, drawdown -0,25%.
 
 Capitale di partenza 100,00 € per moneta. Le decisioni si ricalcolano dalla storia a ogni giro, al prezzo di chiusura del loro giorno.
 
