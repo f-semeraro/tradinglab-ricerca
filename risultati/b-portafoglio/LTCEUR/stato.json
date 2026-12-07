@@ -5,21 +5,32 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 0,
-  "posizione": {
-    "mercato": "LTCEUR",
-    "prezzoIngresso": 39.969975,
-    "prezzoMercatoIngresso": 39.95,
-    "quantita": 2.4993785935592885,
-    "controvaloreIngresso": 99.90009990009992,
-    "commissioneIngresso": 0.09990009990009992,
-    "momentoIngresso": 1796000400,
-    "candelaIngresso": 1795996800,
-    "motivoIngresso": "quinto più alto",
-    "condizioniIngresso": null,
-    "segnaleId": "LTCEUR-688"
-  },
-  "operazioni": [],
+  "capitale": 80.95826235262152,
+  "posizione": null,
+  "operazioni": [
+    {
+      "numero": 1,
+      "mercato": "LTCEUR",
+      "quantita": 2.4993785935592885,
+      "prezzoIngresso": 39.969975,
+      "prezzoUscita": 32.42378,
+      "prezzoMercatoIngresso": 39.95,
+      "prezzoMercatoUscita": 32.44,
+      "momentoIngresso": 1796000400,
+      "momentoUscita": 1796605200,
+      "durataSecondi": 604800,
+      "risultatoEuro": -19.041737647378497,
+      "risultatoPercento": -19.041737647378497,
+      "commissioniTotali": 0.1809394015543757,
+      "commissioneIngresso": 0.09990009990009992,
+      "commissioneUscita": 0.0810393016542758,
+      "motivoIngresso": "quinto più alto",
+      "motivoUscita": "fine della settimana",
+      "condizioniIngresso": null,
+      "condizioniUscita": null,
+      "uscitaScattata": null
+    }
+  ],
   "istantanee": [
     {
       "momento": 1793577600,
@@ -55,6 +66,13 @@
       "portafoglio": 99.7252058830156,
       "mercato": 80.217629020205,
       "prezzo": 39.9
+    },
+    {
+      "momento": 1796601600,
+      "candela": 1796515200,
+      "portafoglio": 80.95826235262152,
+      "mercato": 64.45556858114719,
+      "prezzo": 32.06
     }
   ],
   "benchmark": {
@@ -72,9 +90,10 @@
     "impronta": "b77d6170b06a",
     "K0": 683,
     "eseguite": [
-      688
+      688,
+      689
     ],
-    "ultimaK": 687,
+    "ultimaK": 688,
     "inSospeso": null,
     "lacune": []
   }
