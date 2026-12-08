@@ -13567,6 +13567,90 @@
       "portafoglio": 100,
       "mercato": 58.993959087727184,
       "prezzo": 54.61
+    },
+    {
+      "momento": 1796706000,
+      "candela": 1796702400,
+      "portafoglio": 100,
+      "mercato": 59.35045069180976,
+      "prezzo": 54.94
+    },
+    {
+      "momento": 1796709600,
+      "candela": 1796706000,
+      "portafoglio": 100,
+      "mercato": 59.57730898531686,
+      "prezzo": 55.15
+    },
+    {
+      "momento": 1796713200,
+      "candela": 1796709600,
+      "portafoglio": 100,
+      "mercato": 59.50168955414783,
+      "prezzo": 55.08
+    },
+    {
+      "momento": 1796716800,
+      "candela": 1796713200,
+      "portafoglio": 100,
+      "mercato": 59.188409053590405,
+      "prezzo": 54.79
+    },
+    {
+      "momento": 1796720400,
+      "candela": 1796716800,
+      "portafoglio": 100,
+      "mercato": 59.60971731296074,
+      "prezzo": 55.18
+    },
+    {
+      "momento": 1796724000,
+      "candela": 1796720400,
+      "portafoglio": 100,
+      "mercato": 59.83657560646784,
+      "prezzo": 55.39
+    },
+    {
+      "momento": 1796727600,
+      "candela": 1796724000,
+      "portafoglio": 100,
+      "mercato": 59.72854784765493,
+      "prezzo": 55.29
+    },
+    {
+      "momento": 1796731200,
+      "candela": 1796727600,
+      "portafoglio": 100,
+      "mercato": 60.13905333114397,
+      "prezzo": 55.67
+    },
+    {
+      "momento": 1796734800,
+      "candela": 1796731200,
+      "portafoglio": 100,
+      "mercato": 59.69613952001106,
+      "prezzo": 55.26
+    },
+    {
+      "momento": 1796738400,
+      "candela": 1796734800,
+      "portafoglio": 100,
+      "mercato": 59.60971731296074,
+      "prezzo": 55.18
+    },
+    {
+      "momento": 1796742000,
+      "candela": 1796738400,
+      "portafoglio": 100,
+      "mercato": 58.68067858716976,
+      "prezzo": 54.32
+    },
+    {
+      "momento": 1796745600,
+      "candela": 1796742000,
+      "portafoglio": 100,
+      "mercato": 58.4106091901375,
+      "prezzo": 54.07
     }
   ],
   "benchmark": {
