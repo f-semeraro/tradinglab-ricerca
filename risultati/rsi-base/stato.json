@@ -13721,6 +13721,104 @@
       "portafoglio": 100,
       "mercato": 59.60971731296074,
       "prezzo": 55.18
+    },
+    {
+      "momento": 1796785200,
+      "candela": 1796781600,
+      "portafoglio": 100,
+      "mercato": 58.69148136305105,
+      "prezzo": 54.33
+    },
+    {
+      "momento": 1796788800,
+      "candela": 1796785200,
+      "portafoglio": 100,
+      "mercato": 59.22081738123428,
+      "prezzo": 54.82
+    },
+    {
+      "momento": 1796792400,
+      "candela": 1796788800,
+      "portafoglio": 100,
+      "mercato": 59.210014605352995,
+      "prezzo": 54.81
+    },
+    {
+      "momento": 1796796000,
+      "candela": 1796792400,
+      "portafoglio": 100,
+      "mercato": 59.26402848475944,
+      "prezzo": 54.86
+    },
+    {
+      "momento": 1796799600,
+      "candela": 1796796000,
+      "portafoglio": 100,
+      "mercato": 59.1992118294717,
+      "prezzo": 54.8
+    },
+    {
+      "momento": 1796803200,
+      "candela": 1796799600,
+      "portafoglio": 100,
+      "mercato": 59.933800589399446,
+      "prezzo": 55.48
+    },
+    {
+      "momento": 1796806800,
+      "candela": 1796803200,
+      "portafoglio": 100,
+      "mercato": 60.17146165878784,
+      "prezzo": 55.7
+    },
+    {
+      "momento": 1796810400,
+      "candela": 1796806800,
+      "portafoglio": 100,
+      "mercato": 59.80416727882397,
+      "prezzo": 55.36
+    },
+    {
+      "momento": 1796814000,
+      "candela": 1796810400,
+      "portafoglio": 100,
+      "mercato": 60.20386998643171,
+      "prezzo": 55.73
+    },
+    {
+      "momento": 1796817600,
+      "candela": 1796814000,
+      "portafoglio": 100,
+      "mercato": 60.409122728176236,
+      "prezzo": 55.92
+    },
+    {
+      "momento": 1796821200,
+      "candela": 1796817600,
+      "portafoglio": 100,
+      "mercato": 61.435386436898824,
+      "prezzo": 56.87
+    },
+    {
+      "momento": 1796824800,
+      "candela": 1796821200,
+      "portafoglio": 100,
+      "mercato": 61.59742807511819,
+      "prezzo": 57.02
+    },
+    {
+      "momento": 1796828400,
+      "candela": 1796824800,
+      "portafoglio": 100,
+      "mercato": 62.49405847326529,
+      "prezzo": 57.85
+    },
+    {
+      "momento": 1796832000,
+      "candela": 1796828400,
+      "portafoglio": 100,
+      "mercato": 62.34281961092722,
+      "prezzo": 57.71
     }
   ],
   "benchmark": {
