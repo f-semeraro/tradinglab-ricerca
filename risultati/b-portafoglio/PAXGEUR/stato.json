@@ -5,20 +5,8 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 0,
-  "posizione": {
-    "mercato": "PAXGEUR",
-    "prezzoIngresso": 3371.214765,
-    "prezzoMercatoIngresso": 3369.53,
-    "quantita": 0.02829543803191352,
-    "controvaloreIngresso": 95.3899984753294,
-    "commissioneIngresso": 0.0953899984753294,
-    "momentoIngresso": 1796000400,
-    "candelaIngresso": 1795996800,
-    "motivoIngresso": "quinto più alto",
-    "condizioniIngresso": null,
-    "segnaleId": "PAXGEUR-370"
-  },
+  "capitale": 97.3033630737816,
+  "posizione": null,
   "operazioni": [
     {
       "numero": 1,
@@ -36,6 +24,28 @@
       "commissioniTotali": 0.19548106934334789,
       "commissioneIngresso": 0.09990009990009992,
       "commissioneUscita": 0.09558096944324797,
+      "motivoIngresso": "quinto più alto",
+      "motivoUscita": "fine della settimana",
+      "condizioniIngresso": null,
+      "condizioniUscita": null,
+      "uscitaScattata": null
+    },
+    {
+      "numero": 2,
+      "mercato": "PAXGEUR",
+      "quantita": 0.02829543803191352,
+      "prezzoIngresso": 3371.214765,
+      "prezzoUscita": 3442.2780000000002,
+      "prezzoMercatoIngresso": 3369.53,
+      "prezzoMercatoUscita": 3444,
+      "momentoIngresso": 1796000400,
+      "momentoUscita": 1797210000,
+      "durataSecondi": 1209600,
+      "risultatoEuro": 1.8179745999768642,
+      "risultatoPercento": 1.9039296263381738,
+      "commissioniTotali": 0.19279076231294862,
+      "commissioneIngresso": 0.0953899984753294,
+      "commissioneUscita": 0.09740076383761921,
       "motivoIngresso": "quinto più alto",
       "motivoUscita": "fine della settimana",
       "condizioniIngresso": null,
@@ -85,6 +95,13 @@
       "portafoglio": 98.93273544354307,
       "mercato": 99.71586445801951,
       "prezzo": 3496.42
+    },
+    {
+      "momento": 1797206400,
+      "candela": 1797120000,
+      "portafoglio": 97.3033630737816,
+      "mercato": 98.23713262026881,
+      "prezzo": 3444.57
     }
   ],
   "benchmark": {
@@ -104,9 +121,10 @@
     "eseguite": [
       367,
       368,
-      370
+      370,
+      372
     ],
-    "ultimaK": 370,
+    "ultimaK": 371,
     "inSospeso": null,
     "lacune": []
   }

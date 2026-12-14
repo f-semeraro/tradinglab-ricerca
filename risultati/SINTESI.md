@@ -1,11 +1,11 @@
 # Sintesi del laboratorio
 
 Ogni riga è un portafoglio di carta indipendente, partito con 100,00 €. Il confronto è con il «comprato e basta» sulla stessa coppia, dallo stesso punto di partenza.
-Ultima candela elaborata: quella che apre alle 13 dic 2026, 13:00 (ora di Europe/Rome).
+Ultima candela elaborata: quella che apre alle 14 dic 2026, 04:00 (ora di Europe/Rome).
 
 | strategia | coppia | candele | capitale | vs comprato e basta | operazioni chiuse | drawdown massimo | posizione aperta |
 |---|---|---|---:|---:|---:|---:|---|
-| rsi-base | SOLEUR | 60 min | 100,00 € (0,00%) | 42,35 punti | 0 | 0,00% | no |
+| rsi-base | SOLEUR | 60 min | 100,00 € (0,00%) | 42,21 punti | 0 | 0,00% | no |
 
 ## Strategie settimanali (prova in avanti)
 
@@ -13,14 +13,14 @@ Esecuzione al prezzo di chiusura della candela oraria del lunedì 00:00–01:00 
 
 | strategia | coppia | operazioni chiuse | settimane dentro | rendimento contro buy and hold | drawdown massimo | campione |
 |---|---|---:|---:|---|---:|---|
-| liu-b | XBTUSD | 0 | 0,0% | 0,00% contro -44,75% | 0,00% | campione troppo piccolo per concludere qualcosa |
-| liu-b | XBTEUR | 0 | 0,0% | 0,00% contro -42,71% | 0,00% | campione troppo piccolo per concludere qualcosa |
+| liu-b | XBTUSD | 0 | 0,0% | 0,00% contro -43,34% | 0,00% | campione troppo piccolo per concludere qualcosa |
+| liu-b | XBTEUR | 0 | 0,0% | 0,00% contro -41,07% | 0,00% | campione troppo piccolo per concludere qualcosa |
 
 ## Portafoglio di monete (prova in avanti)
 
 | strategia | monete | settimane trascorse | operazioni chiuse | rendimento contro buy and hold | drawdown massimo | verdetto | campione |
 |---|---:|---:|---:|---|---|---|---|
-| b-portafoglio | 20 | 6 | 2 | -1,01% contro -31,24% (30,24 punti) | -1,01% (buy and hold -31,45%) | in attesa: mancano 46 settimane e 98 operazioni | prova in avanti: tendenza, non indipendente da liu-b e detzel-140 |
+| b-portafoglio | 20 | 7 | 3 | -1,08% contro -31,23% (30,14 punti) | -1,08% (buy and hold -31,45%) | in attesa: mancano 45 settimane e 97 operazioni | prova in avanti: tendenza, non indipendente da liu-b e detzel-140 |
 
 liu-b, detzel-140 e questo portafoglio seguono tutti la stessa tendenza: i loro risultati non sono prove indipendenti.
 
@@ -29,9 +29,9 @@ liu-b, detzel-140 e questo portafoglio seguono tutti la stessa tendenza: i loro 
 
 | strategia | monete | giorni trascorsi | operazioni chiuse | rendimento contro buy and hold | drawdown massimo | verdetto | campione |
 |---|---:|---:|---:|---|---|---|---|
-| b-giornaliera | 20 | 41 | 6 | -3,07% contro -32,25% (29,17 punti) | -3,11% (buy and hold -35,45%) | in attesa del verdetto di liu-b | prova in avanti: tendenza, non indipendente da liu-b |
+| b-giornaliera | 20 | 42 | 6 | -2,96% contro -31,63% (28,67 punti) | -3,11% (buy and hold -35,45%) | in attesa del verdetto di liu-b | prova in avanti: tendenza, non indipendente da liu-b |
 
-Informativo: rendimento annuo -24,29%, rendimento annuo diviso drawdown -7,81, operazioni all'anno 2,7 per moneta. liu-b sulle stesse monete: rendimento -1,01%, drawdown -1,01%.
+Informativo: rendimento annuo -23,00%, rendimento annuo diviso drawdown -7,40, operazioni all'anno 2,6 per moneta. liu-b sulle stesse monete: rendimento -1,08%, drawdown -1,08%.
 
 Capitale di partenza 100,00 € per moneta. Le decisioni si ricalcolano dalla storia a ogni giro, al prezzo di chiusura del loro giorno.
 
