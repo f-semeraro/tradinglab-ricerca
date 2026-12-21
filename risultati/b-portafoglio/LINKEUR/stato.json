@@ -5,8 +5,20 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 100,
-  "posizione": null,
+  "capitale": 0,
+  "posizione": {
+    "mercato": "LINKEUR",
+    "prezzoIngresso": 7.301368859999999,
+    "prezzoMercatoIngresso": 7.29772,
+    "quantita": 13.68237953945802,
+    "controvaloreIngresso": 99.90009990009992,
+    "commissioneIngresso": 0.09990009990009992,
+    "momentoIngresso": 1797814800,
+    "candelaIngresso": 1797811200,
+    "motivoIngresso": "quinto più alto",
+    "condizioniIngresso": null,
+    "segnaleId": "LINKEUR-378"
+  },
   "operazioni": [],
   "istantanee": [
     {
@@ -57,6 +69,13 @@
       "portafoglio": 100,
       "mercato": 65.8296450101217,
       "prezzo": 6.68617
+    },
+    {
+      "momento": 1797811200,
+      "candela": 1797724800,
+      "portafoglio": 100.67919018898935,
+      "mercato": 72.44729571255719,
+      "prezzo": 7.35831
     }
   ],
   "benchmark": {
@@ -73,8 +92,10 @@
   "prova": {
     "impronta": "b77d6170b06a",
     "K0": 370,
-    "eseguite": [],
-    "ultimaK": 376,
+    "eseguite": [
+      378
+    ],
+    "ultimaK": 377,
     "inSospeso": null,
     "lacune": []
   }

@@ -5,8 +5,20 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 100,
-  "posizione": null,
+  "capitale": 0,
+  "posizione": {
+    "mercato": "TAOEUR",
+    "prezzoIngresso": 156.390156,
+    "prezzoMercatoIngresso": 156.312,
+    "quantita": 0.638787647862567,
+    "controvaloreIngresso": 99.90009990009992,
+    "commissioneIngresso": 0.09990009990009992,
+    "momentoIngresso": 1797814800,
+    "candelaIngresso": 1797811200,
+    "motivoIngresso": "quinto più alto",
+    "condizioniIngresso": null,
+    "segnaleId": "TAOEUR-130"
+  },
   "operazioni": [],
   "istantanee": [
     {
@@ -57,6 +69,13 @@
       "portafoglio": 100,
       "mercato": 65.94123376686888,
       "prezzo": 137.5709
+    },
+    {
+      "momento": 1797811200,
+      "candela": 1797724800,
+      "portafoglio": 101.29191853391939,
+      "mercato": 76.00615753170642,
+      "prezzo": 158.569
     }
   ],
   "benchmark": {
@@ -73,8 +92,10 @@
   "prova": {
     "impronta": "b77d6170b06a",
     "K0": 122,
-    "eseguite": [],
-    "ultimaK": 128,
+    "eseguite": [
+      130
+    ],
+    "ultimaK": 129,
     "inSospeso": null,
     "lacune": []
   }

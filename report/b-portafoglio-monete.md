@@ -4,23 +4,23 @@ Solo come informazione: il giudizio è sul portafoglio.
 
 | moneta | operazioni chiuse | posizione aperta | rendimento | buy and hold |
 |---|---:|---|---:|---:|
-| AAVEEUR | 0 | no | 0,00% | -30,84% |
-| ADAEUR | 0 | no | 0,00% | -33,64% |
-| AVAXEUR | 0 | no | 0,00% | -31,42% |
-| BCHEUR | 0 | no | 0,00% | -31,68% |
-| DOTEUR | 0 | no | 0,00% | -39,14% |
-| ETHEUR | 0 | no | 0,00% | -33,04% |
-| LINKEUR | 0 | no | 0,00% | -34,17% |
-| LTCEUR | 1 | sì | -18,99% | -25,41% |
-| NEAREUR | 0 | no | 0,00% | -39,12% |
-| PAXGEUR | 2 | no | -2,70% | -1,76% |
-| SOLEUR | 0 | no | 0,00% | -36,74% |
-| SUIEUR | 0 | no | 0,00% | -33,44% |
-| TAOEUR | 0 | no | 0,00% | -34,06% |
-| TRXEUR | 0 | no | 0,00% | -8,62% |
-| UNIEUR | 0 | no | 0,00% | -42,53% |
-| XBTEUR | 0 | no | 0,00% | -36,94% |
-| XDGEUR | 0 | no | 0,00% | -34,13% |
-| XLMEUR | 0 | no | 0,00% | -24,01% |
-| XRPEUR | 0 | no | 0,00% | -34,76% |
-| ZECEUR | 0 | no | 0,00% | -39,10% |
+| AAVEEUR | 0 | no | 0,00% | -26,79% |
+| ADAEUR | 0 | no | 0,00% | -28,36% |
+| AVAXEUR | 0 | no | 0,00% | -28,03% |
+| BCHEUR | 0 | no | 0,00% | -32,92% |
+| DOTEUR | 0 | no | 0,00% | -35,72% |
+| ETHEUR | 0 | no | 0,00% | -29,17% |
+| LINKEUR | 0 | sì | 0,68% | -27,55% |
+| LTCEUR | 1 | sì | -11,43% | -18,46% |
+| NEAREUR | 0 | no | 0,00% | -43,25% |
+| PAXGEUR | 2 | no | -2,70% | -2,62% |
+| SOLEUR | 0 | no | 0,00% | -33,93% |
+| SUIEUR | 0 | no | 0,00% | -31,93% |
+| TAOEUR | 0 | sì | 1,29% | -23,99% |
+| TRXEUR | 0 | no | 0,00% | -6,56% |
+| UNIEUR | 0 | sì | 0,68% | -35,71% |
+| XBTEUR | 0 | no | 0,00% | -37,91% |
+| XDGEUR | 0 | no | 0,00% | -32,15% |
+| XLMEUR | 0 | no | 0,00% | -27,97% |
+| XRPEUR | 0 | no | 0,00% | -34,77% |
+| ZECEUR | 0 | no | 0,00% | -43,20% |
