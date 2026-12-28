@@ -5,8 +5,20 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 100,
-  "posizione": null,
+  "capitale": 0,
+  "posizione": {
+    "mercato": "ZECEUR",
+    "prezzoIngresso": 738.5320815,
+    "prezzoMercatoIngresso": 738.163,
+    "quantita": 0.13526846348664667,
+    "controvaloreIngresso": 99.90009990009992,
+    "commissioneIngresso": 0.09990009990009992,
+    "momentoIngresso": 1798419600,
+    "candelaIngresso": 1798416000,
+    "motivoIngresso": "quinto più alto",
+    "condizioniIngresso": null,
+    "segnaleId": "ZECEUR-531"
+  },
   "operazioni": [],
   "istantanee": [
     {
@@ -87,12 +99,11 @@
   "prova": {
     "impronta": "b77d6170b06a",
     "K0": 522,
-    "eseguite": [],
+    "eseguite": [
+      531
+    ],
     "ultimaK": 530,
-    "inSospeso": {
-      "W": 531,
-      "tipo": "apertura"
-    },
+    "inSospeso": null,
     "lacune": []
   }
 }

@@ -5,20 +5,8 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 0,
-  "posizione": {
-    "mercato": "LTCEUR",
-    "prezzoIngresso": 37.03851,
-    "prezzoMercatoIngresso": 37.02,
-    "quantita": 2.1836025522531513,
-    "controvaloreIngresso": 80.87738496765387,
-    "commissioneIngresso": 0.08087738496765387,
-    "momentoIngresso": 1797210000,
-    "candelaIngresso": 1797206400,
-    "motivoIngresso": "quinto più alto",
-    "condizioniIngresso": null,
-    "segnaleId": "LTCEUR-690"
-  },
+  "capitale": 84.9019816744023,
+  "posizione": null,
   "operazioni": [
     {
       "numero": 1,
@@ -36,6 +24,28 @@
       "commissioniTotali": 0.1809394015543757,
       "commissioneIngresso": 0.09990009990009992,
       "commissioneUscita": 0.0810393016542758,
+      "motivoIngresso": "quinto più alto",
+      "motivoUscita": "fine della settimana",
+      "condizioniIngresso": null,
+      "condizioniUscita": null,
+      "uscitaScattata": null
+    },
+    {
+      "numero": 2,
+      "mercato": "LTCEUR",
+      "quantita": 2.1836025522531513,
+      "prezzoIngresso": 37.03851,
+      "prezzoUscita": 38.92053,
+      "prezzoMercatoIngresso": 37.02,
+      "prezzoMercatoUscita": 38.94,
+      "momentoIngresso": 1797210000,
+      "momentoUscita": 1798419600,
+      "durataSecondi": 1209600,
+      "risultatoEuro": 3.943719321780776,
+      "risultatoPercento": 4.87129936732526,
+      "commissioniTotali": 0.16586435361069923,
+      "commissioneIngresso": 0.08087738496765387,
+      "commissioneUscita": 0.08498696864304535,
       "motivoIngresso": "quinto più alto",
       "motivoUscita": "fine della settimana",
       "condizioniIngresso": null,
@@ -125,13 +135,11 @@
     "eseguite": [
       688,
       689,
-      690
+      690,
+      692
     ],
     "ultimaK": 691,
-    "inSospeso": {
-      "W": 692,
-      "tipo": "chiusura"
-    },
+    "inSospeso": null,
     "lacune": []
   }
 }

@@ -5,21 +5,32 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 0,
-  "posizione": {
-    "mercato": "LINKEUR",
-    "prezzoIngresso": 7.301368859999999,
-    "prezzoMercatoIngresso": 7.29772,
-    "quantita": 13.68237953945802,
-    "controvaloreIngresso": 99.90009990009992,
-    "commissioneIngresso": 0.09990009990009992,
-    "momentoIngresso": 1797814800,
-    "candelaIngresso": 1797811200,
-    "motivoIngresso": "quinto più alto",
-    "condizioniIngresso": null,
-    "segnaleId": "LINKEUR-378"
-  },
-  "operazioni": [],
+  "capitale": 98.05583443033302,
+  "posizione": null,
+  "operazioni": [
+    {
+      "numero": 1,
+      "mercato": "LINKEUR",
+      "quantita": 13.68237953945802,
+      "prezzoIngresso": 7.301368859999999,
+      "prezzoUscita": 7.173751330000001,
+      "prezzoMercatoIngresso": 7.29772,
+      "prezzoMercatoUscita": 7.17734,
+      "momentoIngresso": 1797814800,
+      "momentoUscita": 1798419600,
+      "durataSecondi": 604800,
+      "risultatoEuro": -1.9441655696669926,
+      "risultatoPercento": -1.9441655696669922,
+      "commissioniTotali": 0.19805408831885168,
+      "commissioneIngresso": 0.09990009990009992,
+      "commissioneUscita": 0.09815398841875178,
+      "motivoIngresso": "quinto più alto",
+      "motivoUscita": "fine della settimana",
+      "condizioniIngresso": null,
+      "condizioniUscita": null,
+      "uscitaScattata": null
+    }
+  ],
   "istantanee": [
     {
       "momento": 1793577600,
@@ -100,13 +111,11 @@
     "impronta": "b77d6170b06a",
     "K0": 370,
     "eseguite": [
-      378
+      378,
+      379
     ],
     "ultimaK": 378,
-    "inSospeso": {
-      "W": 379,
-      "tipo": "chiusura"
-    },
+    "inSospeso": null,
     "lacune": []
   }
 }

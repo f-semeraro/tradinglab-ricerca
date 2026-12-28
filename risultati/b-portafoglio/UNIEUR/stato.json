@@ -5,21 +5,32 @@
     "intervalloCandele": 1440,
     "fusoOrario": "Europe/Rome"
   },
-  "capitale": 0,
-  "posizione": {
-    "mercato": "UNIEUR",
-    "prezzoIngresso": 4.102049999999999,
-    "prezzoMercatoIngresso": 4.1,
-    "quantita": 24.353701173827705,
-    "controvaloreIngresso": 99.90009990009992,
-    "commissioneIngresso": 0.09990009990009992,
-    "momentoIngresso": 1797814800,
-    "candelaIngresso": 1797811200,
-    "motivoIngresso": "quinto più alto",
-    "condizioniIngresso": null,
-    "segnaleId": "UNIEUR-323"
-  },
-  "operazioni": [],
+  "capitale": 103.79059962233988,
+  "posizione": null,
+  "operazioni": [
+    {
+      "numero": 1,
+      "mercato": "UNIEUR",
+      "quantita": 24.353701173827705,
+      "prezzoIngresso": 4.102049999999999,
+      "prezzoUscita": 4.2660659,
+      "prezzoMercatoIngresso": 4.1,
+      "prezzoMercatoUscita": 4.2682,
+      "momentoIngresso": 1797814800,
+      "momentoUscita": 1798419600,
+      "durataSecondi": 604800,
+      "risultatoEuro": 3.790599622339869,
+      "risultatoPercento": 3.790599622339869,
+      "commissioniTotali": 0.20379459401655625,
+      "commissioneIngresso": 0.09990009990009992,
+      "commissioneUscita": 0.10389449411645635,
+      "motivoIngresso": "quinto più alto",
+      "motivoUscita": "fine della settimana",
+      "condizioniIngresso": null,
+      "condizioniUscita": null,
+      "uscitaScattata": null
+    }
+  ],
   "istantanee": [
     {
       "momento": 1793577600,
@@ -100,13 +111,11 @@
     "impronta": "b77d6170b06a",
     "K0": 315,
     "eseguite": [
-      323
+      323,
+      324
     ],
     "ultimaK": 323,
-    "inSospeso": {
-      "W": 324,
-      "tipo": "chiusura"
-    },
+    "inSospeso": null,
     "lacune": []
   }
 }
