@@ -99,6 +99,13 @@
       "portafoglio": 88.56691951938782,
       "mercato": 81.54453716941141,
       "prezzo": 40.56
+    },
+    {
+      "momento": 1798416000,
+      "candela": 1798329600,
+      "portafoglio": 85.42253184414326,
+      "mercato": 78.64946484387016,
+      "prezzo": 39.12
     }
   ],
   "benchmark": {
@@ -120,8 +127,11 @@
       689,
       690
     ],
-    "ultimaK": 690,
-    "inSospeso": null,
+    "ultimaK": 691,
+    "inSospeso": {
+      "W": 692,
+      "tipo": "chiusura"
+    },
     "lacune": []
   }
 }

@@ -109,6 +109,13 @@
       "portafoglio": 97.3033630737816,
       "mercato": 97.37755735334872,
       "prezzo": 3414.43
+    },
+    {
+      "momento": 1798416000,
+      "candela": 1798329600,
+      "portafoglio": 97.3033630737816,
+      "mercato": 96.01661071308905,
+      "prezzo": 3366.71
     }
   ],
   "benchmark": {
@@ -131,7 +138,7 @@
       370,
       372
     ],
-    "ultimaK": 372,
+    "ultimaK": 373,
     "inSospeso": null,
     "lacune": []
   }

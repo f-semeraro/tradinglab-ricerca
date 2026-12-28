@@ -85,6 +85,13 @@
       "portafoglio": 100,
       "mercato": 55.273690229318476,
       "prezzo": 46404.9
+    },
+    {
+      "momento": 1798416000,
+      "candela": 1798329600,
+      "portafoglio": 100,
+      "mercato": 58.65551114260739,
+      "prezzo": 49244.1
     }
   ],
   "benchmark": {
@@ -102,7 +109,7 @@
     "impronta": "a39a95c93e15",
     "K0": 679,
     "eseguite": [],
-    "ultimaK": 689,
+    "ultimaK": 690,
     "inSospeso": null,
     "lacune": []
   }
