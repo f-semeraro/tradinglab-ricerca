@@ -17760,6 +17760,62 @@
       "portafoglio": 100,
       "mercato": 59.38285901945363,
       "prezzo": 54.97
+    },
+    {
+      "momento": 1798862400,
+      "candela": 1798858800,
+      "portafoglio": 100,
+      "mercato": 59.512492330029126,
+      "prezzo": 55.09
+    },
+    {
+      "momento": 1798866000,
+      "candela": 1798862400,
+      "portafoglio": 100,
+      "mercato": 59.0911840706588,
+      "prezzo": 54.7
+    },
+    {
+      "momento": 1798869600,
+      "candela": 1798866000,
+      "portafoglio": 100,
+      "mercato": 58.8535230012704,
+      "prezzo": 54.48
+    },
+    {
+      "momento": 1798873200,
+      "candela": 1798869600,
+      "portafoglio": 100,
+      "mercato": 58.87512855303299,
+      "prezzo": 54.5
+    },
+    {
+      "momento": 1798876800,
+      "candela": 1798873200,
+      "portafoglio": 100,
+      "mercato": 58.68067858716976,
+      "prezzo": 54.32
+    },
+    {
+      "momento": 1798880400,
+      "candela": 1798876800,
+      "portafoglio": 100,
+      "mercato": 58.929142432439434,
+      "prezzo": 54.55
+    },
+    {
+      "momento": 1798884000,
+      "candela": 1798880400,
+      "portafoglio": 100,
+      "mercato": 58.87512855303299,
+      "prezzo": 54.5
+    },
+    {
+      "momento": 1798887600,
+      "candela": 1798884000,
+      "portafoglio": 100,
+      "mercato": 59.0911840706588,
+      "prezzo": 54.7
     }
   ],
   "benchmark": {
